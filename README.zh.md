@@ -30,7 +30,7 @@
 
 - **📐 Agent 能力**：提示词编排、状态栏环境注入与上下文压缩；工作记忆 / 长期记忆分层，Simple Notes / Advanced JSON Cards 存储格式与情景 / 语义 / 程序记忆分类；知识库向量存储与多路召回。
 - **🛠️ 工具体系**：网络搜索、代码解释器、持久化命令行、目录浏览、`grep`/`glob`、`old string -> new string` 文件编辑（编辑后自动运行 Linter 检查）；支持无副作用工具并行调用。
-- **🛡️ 五层安全策略链**：`Scope`（任务授权）➔ `Retriever`（能力检索）➔ `Binder`（参数校验与路径解析）➔ `Executor`（策略评估）➔ `Path-Guard`（规范化与符号链接逃逸阻断）。
+- **🛡️ 八层安全流水线**：`Scope`（任务授权）➔ `Retriever`（能力检索）➔ `Context`（有效任务上下文）➔ `Alignment`（步骤顺序校验）➔ `Binder + Path-Guard`（参数校验与路径防御）➔ `Sidecar`（提示词注入筛查）➔ `Permission`（用户审批与反 TOCTOU 校验）➔ `Idempotency`（幂等重试）。
 - **📊 真实场景评估**：内置端到端评测框架，涵盖真实日常办公、GAIA 复杂多步推理、τ-bench 人机交互协作等 38 组核心评测集，并在真实硬件环境运行验证。
 - **🏗️ 工程化**：Monorepo 架构，全流程执行 `pnpm verify`，整合 TypeScript 类型检查、ESLint、Python Ruff、Vitest 与 Pytest 交叉质量门禁。
 

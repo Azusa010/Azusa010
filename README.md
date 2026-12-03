@@ -30,7 +30,7 @@
 
 - **📐 Agent capabilities**: prompt orchestration, status-bar environment injection, and context compression; tiered memory (working / long-term) with Simple Notes / Advanced JSON Cards and episodic / semantic / procedural categories; vector knowledge base with multi-way retrieval.
 - **🛠️ Toolchain**: web search, code interpreter, persistent CLI, directory listing, `grep`/`glob`, and an `old string -> new string` file editor with post-edit linter checks; safe parallel execution of side-effect-free tools.
-- **🛡️ Five-layer security policy chain**: `Scope` (task authorization) ➔ `Retriever` (capability retrieval) ➔ `Binder` (parameter validation & path resolution) ➔ `Executor` (policy evaluation) ➔ `Path-Guard` (normalization & symlink escape protection).
+- **🛡️ Eight-layer security pipeline**: `Scope` (task authorization) ➔ `Retriever` (capability retrieval) ➔ `Context` (active task check) ➔ `Alignment` (step ordering) ➔ `Binder + Path-Guard` (validated arguments & path defenses) ➔ `Sidecar` (prompt-injection screening) ➔ `Permission` (user approval + anti-TOCTOU check) ➔ `Idempotency` (safe retries).
 - **📊 Real-world evaluation**: end-to-end framework covering daily office tasks, GAIA multi-step reasoning, and τ-bench human–Agent collaboration across 38 core evaluation sets on real hardware.
 - **🏗️ Engineering**: monorepo with a unified `pnpm verify` pipeline integrating TypeScript type checking, ESLint, Python Ruff, Vitest, and Pytest.
 
